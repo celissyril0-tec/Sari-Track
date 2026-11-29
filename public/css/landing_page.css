@@ -3,9 +3,6 @@ html {
   scroll-behavior: smooth;   
 }
 
-
-
-
 body{
     margin: 0;
     font-family: 'Poppins', sans-serif;
@@ -18,7 +15,6 @@ nav{
     padding-left: 10rem;
     padding-right: 10rem;
 }
-
 
 nav h1{
      font-size: 2rem;
@@ -1052,6 +1048,21 @@ footer h2{
     padding-top: 0;
     font-size: clamp(12px, 1.4vw, 17px);
     overflow-wrap: break-word;
+  }
+
+  .footer3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .footer3 a:hover {
+    text-decoration: underline;
+  }
+
+  .footer2 a {
+    color: inherit;
+    text-decoration: none;
+    cursor: default;
   }
 
   .footer2 h2,

@@ -220,6 +220,18 @@ main h3{
   display: none;
 }
 
+.amount {
+  margin: 0;
+  text-align: center;
+}
+
+.note {
+  font-size: 12px;
+  color: gray;
+  margin: 0;
+  text-align: center;
+}
+
 @media (max-width: 600px) {
  
   /* ----- Header ----- */
