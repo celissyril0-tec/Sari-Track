@@ -621,6 +621,10 @@ label span{
   font-size: 14px;
 }
 
+html.pwa-can-install .account-box a[data-pwa-install] {
+  display: block !important;
+}
+
 .account-box a:hover {
   background: #fdf0d8;
 }
