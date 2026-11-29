@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy &amp; Security | SariTrack</title>
+  <link rel="icon" href="pics/catlogo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <style>
+    :root { --accent: #0151ce; --bg: #F1EBDD; --ink: #1b2a4a; }
+    html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Poppins', system-ui, sans-serif; }
+    main { max-width: 680px; margin: 0 auto; padding: 48px 24px 80px; }
+    .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 32px; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; }
+    .brand h1 { font-size: 22px; margin: 0; color: var(--accent); }
+    .brand h1 span { color: #D0AC32; }
+    h2 { color: var(--accent); margin-top: 32px; }
+    h2:first-of-type { margin-top: 0; }
+    p, li { line-height: 1.7; }
+    a.back { display: inline-block; margin-top: 32px; color: var(--accent); text-decoration: none; font-weight: 600; }
+    a.back:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <img src="pics/catlogo.png" alt="">
+      <h1>Sari<span>Track</span></h1>
+    </div>
+
+    <h2>Privacy &amp; Security</h2>
+    <p>
+      This page explains, in plain language, what information SariTrack stores
+      and how it is kept secure. SariTrack is a student project, so this is a
+      general overview rather than a formal legal document.
+    </p>
+
+    <h2>What we store</h2>
+    <ul>
+      <li>Your account details: email address and seller/store name.</li>
+      <li>Your store's data: products, sales, utang records, and customers you add.</li>
+      <li>Nothing you enter is shared with other SariTrack users (every
+        store owner can only see their own data).</li>
+    </ul>
+
+    <h2>How it is kept secure</h2>
+    <ul>
+      <li>Passwords are never stored in plain text; they are handled by our
+        authentication provider's secure system.</li>
+      <li>All data is protected by row-level security rules, so one account
+        cannot read or change another account's records.</li>
+      <li>Data is transmitted over HTTPS.</li>
+    </ul>
+
+    <h2>Your choices</h2>
+    <p>
+      You can update your account and store details at any time from the
+      Settings page, and you can change your password there as well.
+    </p>
+
+    <a class="back" href="landing_page.html">&larr; Back to SariTrack</a>
+  </main>
+</body>
+</html>

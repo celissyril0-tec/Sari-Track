@@ -1,8 +1,4 @@
-// SariTrack service worker.
-// - /api/* is never touched: it carries Bearer tokens and live store data.
-// - Pages (navigations): network first, cached copy / offline page when offline.
-// - Same-origin static assets: stale-while-revalidate.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = `saritrack-${VERSION}`;
 const OFFLINE_URL = '/offline.html';
 
@@ -20,7 +16,6 @@ const PRECACHE = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE)
-      // allSettled-style: one missing file must not block installation
       .then((cache) => Promise.all(PRECACHE.map((url) => cache.add(url).catch(() => {}))))
       .then(() => self.skipWaiting())
   );
