@@ -327,6 +327,21 @@ footer h2{
     color: rgb(105, 105, 105);
 }
 
+.footer3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+  .footer3 a:hover {
+    text-decoration: underline;
+}
+
+  .footer2 a {
+    color: inherit;
+    text-decoration: none;
+    cursor: default;
+}
+  
 .footer2, .footer3{
    padding-top: 2rem;
    margin-left: -4rem;
@@ -1048,21 +1063,6 @@ footer h2{
     padding-top: 0;
     font-size: clamp(12px, 1.4vw, 17px);
     overflow-wrap: break-word;
-  }
-
-  .footer3 a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  .footer3 a:hover {
-    text-decoration: underline;
-  }
-
-  .footer2 a {
-    color: inherit;
-    text-decoration: none;
-    cursor: default;
   }
 
   .footer2 h2,
